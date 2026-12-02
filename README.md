@@ -1,5 +1,9 @@
 # 💫 About Me:
-I'm working through a self-directed six-month roadmap from Go backend fundamentals to an AI specialization track (starting mid-2027) — building projects like a Mini Redis clone in Go along the way.<br><br>I'm looking to collaborate on Go backend or systems projects, especially with people building in public or prepping for AI/ML work.<br><br>I'm looking for help with concurrency in Go (goroutines, channels, and the deadlocks/races that come with them) and the transition from backend engineering into ML.<br><br>I'm currently learning Go and Python, alongside algorithms and the math foundations for AI.<br><br>I'm happy to talk about building things from scratch before reaching for the library that does it for you — data structures, HTTP servers, and now a small database, all done the hard way.<br><br>Fun Fact: I wrote a 'binary search' that was secretly linear search wearing a costume — it passed all the tests anyway.
+Hi there, I'm Tolu (Jasmine) Tim Kolawole<br><br>AI-Native Software Developer | Backend Engineer
+
+I am a builder focused on Backend Architecture and Agentic AI Integration. I believe in understanding the core mechanics of systems—building things from scratch before reaching for the library that does it for you.
+
+Currently, I am a Computer Science student at LAUTECH and a Fellow at Learn2Earn, where I am training to build scalable, AI-driven backend systems.
 
 
 ## 🌐 Socials:
